@@ -1,0 +1,5 @@
+# Requirements for ELECTRICIAN-Defense-Simulation-Orchestrator
+sympy>=1.12
+numpy>=1.24.0
+matplotlib>=3.6.0
+scipy>=1.10.0
